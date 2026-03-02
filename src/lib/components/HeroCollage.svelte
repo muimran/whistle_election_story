@@ -4,7 +4,7 @@
 
 <div class="hero-container">
   <!-- 1. The Image - Using height: auto to preserve natural position -->
-  <img src="{base}/images/header.jpeg" alt="Election Story Header" class="hero-image" />
+  <img src="{base}/images/header_photo.jpeg" alt="Election Story Header" class="hero-image" />
   
   <!-- 2. The Gradient Overlay - Absolute so it doesn't push the image -->
   <div class="fade-overlay"></div>

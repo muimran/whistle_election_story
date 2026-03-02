@@ -61,7 +61,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: 'Tiro Bangla', serif;
       font-size: 0.95rem;
       font-weight: 600;
       color: #333;

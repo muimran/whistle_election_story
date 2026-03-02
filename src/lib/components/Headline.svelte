@@ -1,23 +1,10 @@
 <script>
-    export let publishedDate;
-    export let updatedDate;
+    export let publishedDate; // Kept to avoid breaking parent, but unused now
+    export let updatedDate;   // Kept to avoid breaking parent, but unused now
 
     export let line1 = "নির্বাচন ২০২৬";
     export let title = "কথার বন্যায় নিরবতার রাজনীতি";
     export let standfirst = "দুই প্রধান দলের শীর্ষ নেতার নির্বাচনী জনসভাগুলোর বক্তব্য বিশ্লেষণ করে দেখেছে দ্য হুইসেল।";
-
-    const formatDate = (date) => {
-        if (!date) return '';
-        return date.toLocaleDateString('en-US', {
-            weekday: 'long',
-            year: 'numeric',
-            month: 'long',
-            day: 'numeric'
-        });
-    };
-
-    $: formattedPublished = formatDate(publishedDate);
-    $: formattedUpdated = formatDate(updatedDate);
 </script>
   
 <div class="headline-container">
@@ -30,28 +17,11 @@
         {standfirst}
     </p>
 
-    <div class="date-info">
-        {#if formattedPublished}
-            <p>
-                <span class="date-label">Published:</span>
-                <time datetime={publishedDate?.toISOString() || ''}>
-                    {formattedPublished}
-                </time>
-            </p>
-        {/if}
-        {#if formattedUpdated && formattedUpdated !== formattedPublished}
-            <p>
-                <span class="date-label">Updated:</span>
-                <time datetime={updatedDate?.toISOString() || ''}>
-                    {formattedUpdated}
-                </time>
-            </p>
-        {/if}
-    </div>
-
+    <!-- Updated Credit Section in 3 Lines -->
     <div class="byline">
-        <p><span class="credit-label">Reporting:</span> দ্য হুইসেল টিম</p>
-        <p><span class="credit-label">Visualisation:</span> মোহাম্মদ ইমরান</p>
+        <p>বদরুদ্দোজা বাবু, কে পি আদনান, আশরাফুল হক ও আবু সাঈদ</p>
+        <p>ডেটা, ভিজ্যুয়ালাইজেশন ও ওয়েব ডেভেলপমেন্ট: মুহাম্মদ ইমরান</p>
+        <p class="date-line">১০ ফেব্রুয়ারি, ২০২৬</p>
     </div>
 </div>
   
@@ -59,8 +29,8 @@
     .headline-container {
         max-width: 680px; 
         margin: 0 auto;
-        padding: 4rem 26px 0 26px; 
-        text-align: left;
+        padding: 4rem 24px 0 24px; 
+        text-align: center;
         font-family: 'Tiro Bangla', serif;
     }
   
@@ -75,53 +45,46 @@
     }
     
     .line-1 {
-      color: #b91c1b;
-      font-size: 2.5rem;
+      color: #5f0d0d;
+      font-size: 1.7rem;
       margin-bottom: 0.5rem;
     }
   
     .line-2 {
       color: #1a1a1a;
-      font-size: 3.5rem;
+      font-size: 3.2rem; /* Slightly larger for emphasis */
     }
 
     .standfirst-text {
-      font-size: 1.3rem;
+      font-size: 1.35rem;
       color: #333;
       line-height: 1.6;
-      margin: 0 0 2rem 0;
+      margin: 0 0 2.5rem 0;
     }
 
-    .date-info {
-      font-size: 1rem;
-      color: #666;
-      margin-bottom: 2rem; 
-      line-height: 1.6;
-    }
-
-    .date-label {
-      font-weight: bold;
-      color: #111;
-      margin-right: 0.5em;
-    }
-  
     .byline {
-      font-size: 1rem;
+      font-size: 1.1rem;
       color: #444;
-      line-height: 1.6;
+      line-height: 1.8;
       padding-bottom: 4rem;
+      border-top: 1px solid #eee; /* Optional: adds a subtle separator */
+      padding-top: 1.5rem;
     }
-  
-    .credit-label {
-      font-weight: bold;
-      color: #111;
-      margin-right: 0.5em;
+
+    .byline p {
+      margin: 0;
+    }
+
+    .date-line {
+      color: #666;
+      margin-top: 0.5rem !important;
     }
 
     @media (max-width: 700px) { 
       .headline-container { padding: 3rem 5vw 0 5vw; }
-      .line-1 { font-size: 1.8rem; }
-      .line-2 { font-size: 2.4rem; }
-      .standfirst-text { font-size: 1.15rem; }
+      .line-1 { font-size: 1.5rem; }
+      .line-2 { font-size: 2.2rem; }
+      .standfirst-text { font-size: 1.10rem; }
+      .byline { font-size: .85rem; }
     }
 </style>
