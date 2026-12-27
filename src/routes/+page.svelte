@@ -12,7 +12,7 @@
 </script>
 
 <svelte:head>
-  <title>কথার বন্যায় নীরবতার রাজনীতি | দ্য হুইসেল</title>
+  <title>তারেক রহমান ও শফিকুর রহমানের নির্বাচনী ভাষণ বিশ্লেষণ: কী বললেন, কী এড়িয়ে গেলেন | দ্য হুইসেল</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
@@ -143,7 +143,7 @@
 
 <div class="page-content-wrapper" in:fade={{ duration: 500 }}>
   
-  <HeroCollage />
+  <HeroCollage caption="ইলাস্ট্রেশন: এআই দিয়ে তৈরি" />
 
   <Headline 
     line1="নির্বাচনী বিশ্লেষণ "

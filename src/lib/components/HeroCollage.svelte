@@ -1,14 +1,21 @@
 <script>
   import { base } from '$app/paths';
+
+  export let caption = "";
 </script>
 
 <div class="hero-container">
   <!-- 1. The Image - Using height: auto to preserve natural position -->
-  <img src="{base}/images/header_photo.jpeg" alt="Election Story Header" class="hero-image" />
-  
+  <img src="{base}/images/header_photo.jpeg" alt="জনসভার মঞ্চে মাইক্রোফোন, সামনে মানুষের ভিড় (এআই দিয়ে তৈরি ইলাস্ট্রেশন)" class="hero-image" />
+
   <!-- 2. The Gradient Overlay - Absolute so it doesn't push the image -->
   <div class="fade-overlay"></div>
 </div>
+
+<!-- 3. The Caption - Outside the container so the fade doesn't cover it -->
+{#if caption}
+  <p class="hero-caption">{caption}</p>
+{/if}
 
 <style>
   .hero-container {
@@ -42,5 +49,15 @@
     
     pointer-events: none;
     z-index: 2;
+  }
+
+  .hero-caption {
+    margin: 0 0 4px 0;
+    padding-right: 20px;
+    text-align: right;
+    font-size: 17px;
+    line-height: 26px;
+    color: #6d6d6d;
+    font-style: italic;
   }
 </style>

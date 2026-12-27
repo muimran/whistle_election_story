@@ -11,7 +11,7 @@ const config = {
 
 		// This is the crucial part for the subfolder
 		paths: {
-			base: process.env.NODE_ENV === 'production' ? '/bgb' : ''
+			base: process.env.NODE_ENV === 'production' ? '/election_2026_leader_speech' : ''
 		}
 	}
 };
